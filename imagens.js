@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('img[src^="img:"]').forEach(i=>{let k=i.getAttribute('src').slice(4);if(window.IMGS&&window.IMGS[k])i.src=window.IMGS[k]});if(window.produtos)window.produtos.forEach(p=>{['img','img2'].forEach(k=>{if(p[k]&&p[k].startsWith('img:'))p[k]=window.IMGS[p[k].slice(4)]||p[k]})});});
