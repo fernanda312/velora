@@ -49,3 +49,23 @@ img,video{max-width:100%}
  .sec-head{align-items:flex-start}
 }
 @media(max-width:380px){.logo{font-size:16px}.navbtn{padding:7px 8px;font-size:9px}}
+
+/* velora3 compacto */
+header{grid-template-columns:1fr auto;padding:12px 20px}
+.logo{text-align:left;font-size:24px}
+.navbtn{min-height:36px;padding:8px 14px}
+.btn{padding:13px 26px}
+section{padding:44px 20px}
+.frame{height:min(58vh,560px);min-height:340px}
+.frame .cap{display:block}
+footer{display:block;text-align:center;padding:40px 20px}
+footer .logo{text-align:center}
+.flinks{display:flex;justify-content:center;gap:22px;flex-wrap:wrap}
+.flinks a{display:inline;margin:0;color:#cfc6d8}
+@media(max-width:760px){
+ header{padding:10px 12px;grid-template-columns:1fr auto}
+ .logo{font-size:18px}
+ .hero{height:min(78svh,132vw);min-height:440px}
+ section{padding:34px 14px}
+ .frame{height:48vh;min-height:300px}
+}
